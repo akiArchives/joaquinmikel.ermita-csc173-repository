@@ -207,4 +207,4 @@ Colab provides its own `google.colab` module. A standalone local application is 
 6. Torchvision. ResNet18 documentation. https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html
 
 ## GitHub Pages
-Project site: [Insert published GitHub Pages URL after deployment.]
+Project site: [DocRotate](https://akiarchives.github.io/DocRotate/)
