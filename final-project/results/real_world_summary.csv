@@ -1,0 +1,4 @@
+method,correct_predictions,total_predictions,mean_confidence,accuracy
+clahe,12,20,71.7195576429367,60.0
+grayscale,11,20,68.73327136039734,55.00000000000001
+binary,10,20,80.20547449588776,50.0
