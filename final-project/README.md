@@ -150,7 +150,7 @@ Five convenience-sampled smartphone document photographs were rotated into four 
 CLAHE uses clip limit 2.0 and an 8 × 8 tile grid. Adaptive Gaussian thresholding uses block size 31 and C=10. CLAHE is the provisional demo default, selected on this small exploratory sample rather than independently validated. The four rotations of each photograph are correlated, so these results do not establish population-level accuracy.
 
 ### Demo
-The interactive Colab prototype supports image upload, preprocessing selection, predicted orientation and confidence, automatic rotation correction, optional manual rotation, original-color/grayscale/black-and-white output, and PNG download. It preserves original image resolution when correcting cardinal rotations. It does not perform perspective rectification or OCR.
+[Video Demo](https://youtu.be/fS2iWkdD9Cw)
 
 <!-- Record and add demo/docrotate.gif and demo/CSC173_Ermita_Final.mp4 (or a hosted video link) before submission. -->
 
@@ -159,7 +159,7 @@ The interactive Colab prototype supports image upload, preprocessing selection, 
 - **Limitations:** Overfitting, possible source orientation label noise, small dataset subset, and domain shift. Smartphone photographs can contain shadows, perspective distortion and distracting backgrounds absent from many scans.
 - **Insights:** Partial fine-tuning improved held-out performance substantially. Adaptive thresholding had the highest mean confidence but lowest photo accuracy, showing that confidence is not a guarantee of correctness. No augmentation ablation was performed, so its independent contribution is unknown.
 
-![Misclassified samples](images/misclassified_samples.png)
+
 
 ## Ethical Considerations
 - **Bias:** The selected scanned documents may not represent local languages, layouts, handwriting, or camera conditions equally well.
